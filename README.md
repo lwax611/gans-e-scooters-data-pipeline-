@@ -19,9 +19,9 @@ The main objectives of this project were to:
 
 - Collect city information through web scraping.
 - Collect population data through web scraping.
-- Retrieve weather forecasts using an API.
-- Retrieve airport information using an API.
-- Retrieve flight arrival information using an API.
+- Retrieve [weather forecasts](https://openweathermap.org/api/forecast5?collection=current_forecast) using an API.
+- Retrieve [airport information](https://rapidapi.com/aedbx-aedbx/api/aerodatabox/playground/apiendpoint_40271c13-cd08-40be-954d-3290219fb71d) using an API.
+- Retrieve [flight arrival information](https://rapidapi.com/aedbx-aedbx/api/aerodatabox/playground/apiendpoint_3dbf8f9a-22de-4a99-8e7d-e542f6e63e4f) using an API.
 - Transform the collected data into structured Pandas DataFrames.
 - Store the data in a relational SQL database.
 - Retrieve the stored data from SQL for validation and further use.
