@@ -43,4 +43,6 @@ MySQL Database
       ↓
 SQL Tables
 
+```
+
 ![Data Pipeline](DataPipeline.png)
