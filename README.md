@@ -2,7 +2,10 @@
 
 ## 🎯 Project Overview
 
-This project focuses on building a local data pipeline that collects data from multiple external sources, transforms it using Python, and stores it in a SQL database for **Gans'** use.
+**Gans**, a startup developing an e-scooter-sharing system, aims to operate in the most populous cities around the world. It has identified that operational success depends on having scooters parked where users actually need them. Scooter distribution is affected by patterns like terrains, morning commutes toward city centres, weather-driven drops in usage, and tourist demand concentrated around landmarks. To address these imbalances, Gans needs reliable, up-to-date data about the cities it operates in.
+
+This project supports that need by building a local data pipeline that collects city, weather, and flight data from external sources, transforms it using Python, and stores it in a SQL database for Gans' use.
+
 
 The project demonstrates two main data acquisition methods:
 
