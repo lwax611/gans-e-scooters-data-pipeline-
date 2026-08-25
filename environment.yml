@@ -1,0 +1,12 @@
+name: gans
+channels:
+  - defaults
+dependencies:
+  - pymysql= 1.2.0  
+  - beatifulsoup4= 4.15.0  
+  - python=3.10.20
+  - jupyterlab=4.0.11
+  - sqlalchemy=2.0.51 
+  - pandas=2.3.3
+  - requests=2.34.2 
+
